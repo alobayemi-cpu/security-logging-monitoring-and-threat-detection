@@ -21,6 +21,7 @@ We reviewed research on security information and event management (SIEM), stream
 | Closing | Nov. 13–30 | Presented and reviewed the findings, then completed the IEEE-format report. |
 
 ## Results and Visualization
+![Heatmap showing documentation gaps across five simulated security scenarios](./baseline_documentation_heatmap.png)
 
 The illustrative baseline documented **22 of 25 checklist elements (88%)**. Evidence and handoff had the lowest coverage at **60%**, accounting for two of the three gaps. These scores measure **documentation completeness** in the simulated case.
 
